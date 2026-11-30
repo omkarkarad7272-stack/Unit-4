@@ -4,7 +4,7 @@
 
 The procedural Student Management System is redesigned with **classes and objects** — encapsulation, inheritance, polymorphism and abstraction — so the code is reusable, maintainable and scalable. Data is stored in JSON and exported to CSV.
 
-- **Author:** Khushi Pansare (Roll No. 48)
+- **Author:** Omkar Maruti Karad (Roll No.15)
 - **Language:** Python 3.8+ (standard library only)
 
 ## Class overview
