@@ -1,0 +1,10 @@
+roll,name,department,semester,type,subject_code,subject,marks,max_marks,attendance_%
+101,Aarav Patil,CSE,3,Undergraduate,MA101,Mathematics,88.0,100,92.0
+101,Aarav Patil,CSE,3,Undergraduate,PH101,Physics,92.0,100,90.0
+101,Aarav Patil,CSE,3,Undergraduate,CS101,Programming,95.0,100,96.0
+102,Diya Joshi,CSE,3,Undergraduate,MA101,Mathematics,45.0,100,60.0
+102,Diya Joshi,CSE,3,Undergraduate,PH101,Physics,52.0,100,64.0
+102,Diya Joshi,CSE,3,Undergraduate,CS101,Programming,38.0,100,70.0
+103,Sneha Kulkarni,IT,1,Graduate,MA101,Mathematics,76.0,100,80.0
+103,Sneha Kulkarni,IT,1,Graduate,PH101,Physics,58.0,100,78.0
+103,Sneha Kulkarni,IT,1,Graduate,CS101,Programming,64.0,100,82.0

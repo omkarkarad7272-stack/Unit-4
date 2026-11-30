@@ -1,0 +1,140 @@
+[
+  {
+    "type": "UndergraduateStudent",
+    "roll": "101",
+    "name": "Aarav Patil",
+    "department": "CSE",
+    "semester": 3,
+    "subjects": [
+      {
+        "code": "MA101",
+        "name": "Mathematics",
+        "max_marks": 100
+      },
+      {
+        "code": "PH101",
+        "name": "Physics",
+        "max_marks": 100
+      },
+      {
+        "code": "CS101",
+        "name": "Programming",
+        "max_marks": 100
+      }
+    ],
+    "exam": {
+      "name": "Semester Exam",
+      "marks": {
+        "MA101": 88.0,
+        "PH101": 92.0,
+        "CS101": 95.0
+      }
+    },
+    "attendance": {
+      "MA101": [
+        46,
+        50
+      ],
+      "PH101": [
+        45,
+        50
+      ],
+      "CS101": [
+        48,
+        50
+      ]
+    }
+  },
+  {
+    "type": "UndergraduateStudent",
+    "roll": "102",
+    "name": "Diya Joshi",
+    "department": "CSE",
+    "semester": 3,
+    "subjects": [
+      {
+        "code": "MA101",
+        "name": "Mathematics",
+        "max_marks": 100
+      },
+      {
+        "code": "PH101",
+        "name": "Physics",
+        "max_marks": 100
+      },
+      {
+        "code": "CS101",
+        "name": "Programming",
+        "max_marks": 100
+      }
+    ],
+    "exam": {
+      "name": "Semester Exam",
+      "marks": {
+        "MA101": 45.0,
+        "PH101": 52.0,
+        "CS101": 38.0
+      }
+    },
+    "attendance": {
+      "MA101": [
+        30,
+        50
+      ],
+      "PH101": [
+        32,
+        50
+      ],
+      "CS101": [
+        35,
+        50
+      ]
+    }
+  },
+  {
+    "type": "GraduateStudent",
+    "roll": "103",
+    "name": "Sneha Kulkarni",
+    "department": "IT",
+    "semester": 1,
+    "subjects": [
+      {
+        "code": "MA101",
+        "name": "Mathematics",
+        "max_marks": 100
+      },
+      {
+        "code": "PH101",
+        "name": "Physics",
+        "max_marks": 100
+      },
+      {
+        "code": "CS101",
+        "name": "Programming",
+        "max_marks": 100
+      }
+    ],
+    "exam": {
+      "name": "Semester Exam",
+      "marks": {
+        "MA101": 76.0,
+        "PH101": 58.0,
+        "CS101": 64.0
+      }
+    },
+    "attendance": {
+      "MA101": [
+        40,
+        50
+      ],
+      "PH101": [
+        39,
+        50
+      ],
+      "CS101": [
+        41,
+        50
+      ]
+    }
+  }
+]
